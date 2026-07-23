@@ -1,0 +1,4 @@
+dist/
+nettriage-*.json
+nettriage-*.txt
+.DS_Store
